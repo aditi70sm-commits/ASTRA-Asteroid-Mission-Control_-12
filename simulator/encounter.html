@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTRA | Encounter Simulator</title>
+
+    <link rel="stylesheet" href="encounter.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+<div id="space-container"></div>
+
+<div class="topbar">
+    <div class="brand">✦ ASTRA</div>
+    <div class="status">● SPACE TRACKING SYSTEM ONLINE</div>
+</div>
+
+<div class="heading">
+    <p>DEEP SPACE OBSERVATION SYSTEM</p>
+    <h1>ENCOUNTER SIMULATOR</h1>
+    <span>EARTH · ASTEROID · ORBITAL INTELLIGENCE</span>
+</div>
+
+<div class="info-panel">
+    <div class="metric">
+        <small>EARTH</small>
+        <strong>3D PLANET</strong>
+    </div>
+    <div class="metric">
+        <small>ASTEROID</small>
+        <strong>TRACKING</strong>
+    </div>
+    <div class="metric">
+        <small>SIMULATION</small>
+        <strong id="sim-status">READY</strong>
+    </div>
+</div>
+
+<div class="controls">
+    <button id="play-btn">▶ PLAY</button>
+    <button id="pause-btn">Ⅱ PAUSE</button>
+    <button id="reset-btn">↺ RESET</button>
+</div>
+
+<div class="footer">
+    ASTRA MISSION CONTROL · 3D VISUALIZATION
+</div>
+
+<script type="module" src="encounter.js"></script>
+
+</body>
+</html>

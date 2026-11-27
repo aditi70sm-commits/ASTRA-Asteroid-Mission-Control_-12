@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #020711;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+#space-container {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+}
+
+canvas {
+    display: block;
+}
+
+.topbar {
+    position: absolute;
+    top: 25px;
+    left: 35px;
+    right: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+}
+
+.brand {
+    color: #63dcff;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.status {
+    color: #6affc0;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.heading {
+    position: absolute;
+    top: 105px;
+    left: 40px;
+    z-index: 2;
+}
+
+.heading p {
+    color: #65dfff;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.heading h1 {
+    font-size: clamp(25px, 4vw, 48px);
+    letter-spacing: 3px;
+    text-shadow: 0 0 25px #168cff;
+}
+
+.heading span {
+    display: block;
+    color: #9cb8d2;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+}
+
+.info-panel {
+    position: absolute;
+    bottom: 105px;
+    left: 35px;
+    display: flex;
+    gap: 12px;
+    z-index: 2;
+}
+
+.metric {
+    padding: 17px 22px;
+    background: rgba(7, 25, 45, .82);
+    border: 1px solid rgba(70, 190, 255, .35);
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+}
+
+.metric small {
+    display: block;
+    color: #78b9dd;
+    font-size: 10px;
+    margin-bottom: 9px;
+}
+
+.metric strong {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.controls {
+    position: absolute;
+    bottom: 35px;
+    right: 35px;
+    display: flex;
+    gap: 10px;
+    z-index: 3;
+}
+
+button {
+    padding: 13px 20px;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    background: rgba(5, 32, 55, .9);
+    color: #8de5ff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #087eae;
+    color: white;
+    box-shadow: 0 0 20px #168cff;
+}
+
+.footer {
+    position: absolute;
+    bottom: 12px;
+    left: 35px;
+    color: #66849f;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 650px) {
+    .info-panel {
+        left: 12px;
+        bottom: 90px;
+        gap: 5px;
+    }
+
+    .metric {
+        padding: 10px;
+    }
+
+    .metric strong {
+        font-size: 10px;
+    }
+
+    .controls {
+        right: 12px;
+        bottom: 25px;
+    }
+
+    button {
+        padding: 10px;
+        font-size: 10px;
+    }
+}

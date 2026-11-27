@@ -1,0 +1,235 @@
+
+/* ==========================================
+   ASTEROID TRACKER - MISSION CONTROL THEME
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+/* Main background */
+.stApp {
+    background:
+        radial-gradient(ellipse at 15% 10%, #14264a 0%, transparent 38%),
+        radial-gradient(ellipse at 85% 75%, #17143b 0%, transparent 38%),
+        #070b18;
+    color: #eaf4ff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Main content */
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Hide Streamlit branding */
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #101d35, #090f20);
+    border-right: 1px solid #263d62;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #77dcff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif !important;
+    color: #e7f6ff;
+    letter-spacing: 1px;
+}
+
+/* Paragraphs */
+p, label {
+    color: #c4d5ed;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #152847, #10172b);
+    border: 1px solid #294b76;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 170, 255, 0.08);
+    transition: 0.3s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    border-color: #49cfff;
+    box-shadow: 0 0 22px rgba(0, 190, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #9bb9da;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #65d9ff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* Buttons */
+.stButton > button,
+.stFormSubmitButton > button {
+    background: linear-gradient(100deg, #087bcb, #5146cf);
+    color: white;
+    border: 1px solid #48caff;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background: linear-gradient(100deg, #159de9, #7466ff);
+    border-color: #a1eaff;
+    box-shadow: 0 0 20px rgba(37, 180, 255, 0.35);
+    transform: translateY(-2px);
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input {
+    background: #111d34;
+    color: white;
+    border: 1px solid #34547b;
+    border-radius: 9px;
+}
+
+/* Dropdowns */
+.stSelectbox div[data-baseweb="select"] > div {
+    background: #111d34;
+    border-color: #34547b;
+    border-radius: 9px;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+    border-bottom: 1px solid #29486b;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #9db8d9;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #64d9ff !important;
+    border-bottom-color: #64d9ff !important;
+}
+
+/* Dataframes */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #294b76;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Expanders */
+details {
+    background: #101c32;
+    border: 1px solid #29486b;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Alerts */
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+    border: 1px solid #315b82;
+}
+
+/* Plotly charts */
+div[data-testid="stPlotlyChart"] {
+    background: linear-gradient(145deg, #101a2e, #090f20);
+    border: 1px solid #294b76;
+    border-radius: 16px;
+    padding: 8px;
+    box-shadow: 0 0 25px rgba(0, 150, 255, 0.08);
+}
+
+/* Custom section cards */
+.space-card {
+    background: linear-gradient(145deg, #172a49, #10182c);
+    border: 1px solid #315780;
+    border-radius: 16px;
+    padding: 22px;
+    margin: 12px 0;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.space-card:hover {
+    border-color: #55ceff;
+    box-shadow: 0 0 20px rgba(42, 180, 255, 0.15);
+}
+
+.space-label {
+    color: #70d9ff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.space-value {
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/* Hero banner */
+.hero-banner {
+    background:
+        radial-gradient(circle at 85% 50%, #243e79, transparent 35%),
+        linear-gradient(120deg, #101d39, #11102c);
+    border: 1px solid #365c8a;
+    border-radius: 20px;
+    padding: 35px;
+    margin-bottom: 28px;
+    box-shadow: 0 0 35px rgba(35, 130, 255, 0.12);
+}
+
+.hero-title {
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(25px, 4vw, 40px);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero-subtitle {
+    color: #a9c7e9;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* Small screen support */
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1rem;
+    }
+
+    .hero-banner {
+        padding: 20px;
+    }
+}
