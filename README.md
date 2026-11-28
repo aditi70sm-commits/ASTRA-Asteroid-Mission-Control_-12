@@ -218,6 +218,122 @@ streamlit run app.py
 
 
 
+\## 🏗️ System Architecture
+
+
+
+ASTRA follows a modular architecture that separates data acquisition, application logic, visualization and simulation.
+
+
+
+```mermaid
+
+flowchart TB
+
+
+
+&#x20;   U\["User / Space Researcher"]
+
+
+
+&#x20;   subgraph APP\["ASTRA MISSION CONTROL"]
+
+&#x20;       A\["app.py - Streamlit Interface"]
+
+&#x20;   end
+
+
+
+&#x20;   subgraph DATA\["DATA ACQUISITION"]
+
+&#x20;       B\["asteroid\_data.py"]
+
+&#x20;       N\["NASA NeoWs API"]
+
+&#x20;       J\["JPL Horizons System"]
+
+&#x20;   end
+
+
+
+&#x20;   subgraph VIS\["VISUALIZATION ENGINE"]
+
+&#x20;       C\["asteroid\_3d.py"]
+
+&#x20;       D\["three\_d\_scene.py"]
+
+&#x20;       P\["Plotly / 3D Visualizations"]
+
+&#x20;   end
+
+
+
+&#x20;   subgraph SIM\["ENCOUNTER SIMULATOR"]
+
+&#x20;       E\["encounter.html"]
+
+&#x20;       F\["encounter.css"]
+
+&#x20;       G\["encounter.js"]
+
+&#x20;   end
+
+
+
+&#x20;   U --> A
+
+&#x20;   A --> B
+
+&#x20;   B <--> N
+
+&#x20;   B <--> J
+
+&#x20;   A --> C
+
+&#x20;   A --> D
+
+&#x20;   C --> P
+
+&#x20;   D --> P
+
+&#x20;   A --> E
+
+&#x20;   E --- F
+
+&#x20;   E --- G
+
+```
+
+
+
+\### Architecture Components
+
+
+
+| Component | Responsibility |
+
+|---|---|
+
+| app.py | Main application interface |
+
+| asteroid\_data.py | Asteroid data acquisition and processing |
+
+| asteroid\_3d.py | 3D asteroid visualization |
+
+| three\_d\_scene.py | 3D scene generation |
+
+| simulator/ | Interactive encounter simulator |
+
+| NASA NeoWs | Near-Earth Object data |
+
+| JPL Horizons | Astronomical and orbital data |
+
+
+
+\*The diagram represents the intended high-level architecture. Individual API and module connections will be validated against the implementation.\*
+
+
+
 \## 🔭 Vision
 
 
