@@ -383,3 +383,8 @@ Explore the ASTRA mission-control experience through the following platform view
 
 ### 7. Close-Approach Monitoring
 ![Close-Approach Monitoring](assets/close-approach-monitoring.png)
+### 6. Earth Approach Analysis
+![Earth Approach Analysis](assets/earth-approach-analysis.png)
+
+### 7. Close-Approach Monitoring
+![Close-Approach Monitoring](assets/close-approach-monitoring.png)
