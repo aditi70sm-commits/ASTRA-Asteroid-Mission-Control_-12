@@ -350,7 +350,7 @@ ASTRA aims to evolve into a comprehensive asteroid observation and analysis envi
 
 
 
-Developed by Aditi Singh.
+Developed by Aditi .
 
 
 
@@ -359,4 +359,27 @@ Developed by Aditi Singh.
 
 
 \*Exploring the objects that travel through our cosmic neighbourhood.\*
+## 🌌 ASTRA — Platform Preview
 
+Explore the ASTRA mission-control experience through the following platform views.
+
+### 1. Mission Overview
+![ASTRA Dashboard](assets/astra-dashboard.png)
+
+### 2. Asteroid Database
+![Asteroid Database](assets/asteroid-database.png)
+
+### 3. 3D Space Visualization
+![3D Asteroid Visualization](assets/asteroid-3d-visualization.png)
+
+### 4. Encounter Simulator
+![Encounter Simulator](assets/encounter-simulator.png)
+
+### 5. Mission Intelligence
+![Mission Intelligence](assets/mission-intelligence.png)
+
+### 6. Earth Approach Analysis
+![Earth Approach Analysis](assets/earth-approach-analysis.png)
+
+### 7. Close-Approach Monitoring
+![Close-Approach Monitoring](assets/close-approach-monitoring.png)
