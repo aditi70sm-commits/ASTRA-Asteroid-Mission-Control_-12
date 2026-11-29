@@ -359,9 +359,12 @@ Developed by Aditi .
 
 
 \*Exploring the objects that travel through our cosmic neighbourhood.\*
+
+
+
 ## 🌌 ASTRA — Platform Preview
 
-Explore the ASTRA mission-control experience through the following platform views.
+Explore the ASTRA mission-control experience through these platform views.
 
 ### 1. Mission Overview
 ![ASTRA Dashboard](assets/astra-dashboard.png)
@@ -383,8 +386,7 @@ Explore the ASTRA mission-control experience through the following platform view
 
 ### 7. Close-Approach Monitoring
 ![Close-Approach Monitoring](assets/close-approach-monitoring.png)
-### 6. Earth Approach Analysis
-![Earth Approach Analysis](assets/earth-approach-analysis.png)
+
 
 ### 7. Close-Approach Monitoring
 ![Close-Approach Monitoring](assets/close-approach-monitoring.png)
